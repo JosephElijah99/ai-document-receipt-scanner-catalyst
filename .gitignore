@@ -3,3 +3,6 @@
 
 # Virtual environment
 .scanner/
+
+__pycache__/
+*.pyc
